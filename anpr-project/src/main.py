@@ -8,8 +8,6 @@ import cv2
 
 from temporal import TemporalPlateTracker
 from pipeline import (
-import utils.transport
-import utils.session
     CSV_PATH,
     SCREENSHOT_DIR,
     append_plate_log,
